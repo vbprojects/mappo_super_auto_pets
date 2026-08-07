@@ -1,0 +1,27 @@
+{
+  "held_out_eval": {
+    "num_games": 10,
+    "num_players": 2,
+    "win_rate": 0.0,
+    "avg_place": 1.5,
+    "avg_reward": 18.3955,
+    "reward_std": 15.74280644453205,
+    "action_distribution": {
+      "buy_pet": 388,
+      "sell": 260,
+      "buy_food": 95,
+      "end_turn": 138,
+      "reorder": 96,
+      "combine": 36,
+      "roll": 108,
+      "buy_food_team": 1
+    }
+  },
+  "head_to_head": {
+    "wins_a": 8,
+    "wins_b": 2,
+    "draws": 0
+  },
+  "primary_checkpoint": "data/mappo_6522880.pt",
+  "opponent_checkpoint": "data/mappo_1605632.pt"
+}

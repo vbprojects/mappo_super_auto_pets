@@ -1,0 +1,12 @@
+{
+  "obs_dim": 1213,
+  "act_dim": 213,
+  "hidden": 1024,
+  "depth": 6,
+  "use_norm": true,
+  "dropout": 0.0,
+  "residual": true,
+  "separate_towers": true,
+  "total_params": 10927318,
+  "trainable_params": 10927318
+}

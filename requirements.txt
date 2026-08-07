@@ -1,0 +1,11 @@
+# Python packages required to run the MAPPO Super Auto Pets project.
+# The `sapai` and `sapai-gym` packages are NOT pip-installed — they are local
+# copies inside this folder, added to sys.path by `_bootstrap.py`.
+
+torch>=2.0
+numpy>=1.21
+matplotlib>=3.5
+tqdm>=4.60
+pettingzoo>=1.24
+gymnasium>=0.29
+scikit-learn>=1.0
